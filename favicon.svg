@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>个人 CRM 通讯录</title>
+  <rect width="64" height="64" fill="#EA580C"/>
+  <rect x="17" y="11" width="33" height="42" rx="5" fill="#FFF8EE"/>
+  <path d="M13 20h8m-8 12h8m-8 12h8" fill="none" stroke="#5A2A18" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="35" cy="27" r="5" fill="#EA580C"/>
+  <path d="M26 41a9 9 0 0 1 18 0z" fill="#EA580C"/>
+</svg>
